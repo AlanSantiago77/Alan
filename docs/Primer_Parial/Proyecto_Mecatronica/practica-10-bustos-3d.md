@@ -1,7 +1,7 @@
 ---
 tipo: practica
 numero: 10
-title: Bustos en 3D
+title: Escáner
 portada: ../pruebas/bustos-3d/02.jpg
 materiales: [Escáner 3D, CrealityScan, Bambu Studio, Impresora Bambu Lab A1, PLA]
 etiquetas: [escaneo 3D, malla, impresión 3D, boquilla]
