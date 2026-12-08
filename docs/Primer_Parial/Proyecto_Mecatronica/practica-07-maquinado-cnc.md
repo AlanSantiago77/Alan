@@ -144,6 +144,8 @@ El origen de trabajo, identificado habitualmente mediante sistemas como G54, deb
 
 La parte práctica se realizó utilizando una máquina CNC controlada desde una computadora. Para el ejercicio se trabajó con unicel rosa, un material ligero que permite observar el proceso de corte y la formación de la geometría programada.
 
+Además de la máquina que trabajó el unicel, se observó una segunda máquina CNC, de color rojo, que realizó su recorrido sobre un tablero de madera. Ambos equipos siguieron el mismo principio: un programa generado en el software CAM que se ejecuta sobre la mesa de trabajo.
+
 ### Preparación y fijación del material
 
 Antes de iniciar el trabajo, fue necesario colocar el material sobre la superficie de la máquina y evitar que se desplazara durante el recorrido de la herramienta.
@@ -171,7 +173,27 @@ Antes de comenzar el corte, también es necesario comprobar que la herramienta, 
 
 Con la configuración revisada, se inició el ciclo de maquinado desde la interfaz de control. Durante esta etapa, la máquina realizó los movimientos programados para retirar material y formar la geometría diseñada.
 
-El proceso permitió observar cómo las instrucciones generadas por el software se traducen en movimientos físicos de la herramienta.
+El proceso permitió observar cómo las instrucciones generadas por el software se traducen en movimientos físicos de la herramienta. En el siguiente video se aprecia la herramienta recorriendo el diseño sobre el unicel rosa.
+
+<div class="galeria galeria--una" markdown>
+
+<video controls playsinline preload="metadata" style="width:100%;border-radius:12px" src="../pruebas/maquinado-cnc/video-unicel.mp4"></video>
+
+**Video 1. Maquinado sobre unicel rosa.** La herramienta graba el diseño sobre el material mientras la máquina ejecuta el programa.
+
+</div>
+
+### Corte en la máquina roja
+
+En la segunda máquina se trabajó sobre un tablero de madera. Durante el recorrido, una persona acomodó la manguera de extracción de viruta sobre el tablero para mantener la superficie libre de residuos mientras el equipo avanzaba.
+
+<div class="galeria galeria--una" markdown>
+
+<video controls playsinline preload="metadata" style="width:100%;border-radius:12px" src="../pruebas/maquinado-cnc/video-roja.mp4"></video>
+
+**Video 2. Trayectoria en la máquina roja.** Vista del tablero durante el maquinado, con el diseño ya grabado sobre la madera.
+
+</div>
 
 ## 5. Resultado del maquinado
 
@@ -183,7 +205,7 @@ La revisión de la pieza terminada también permitió observar la forma obtenida
 
 ![Tablero con la trayectoria terminada](../pruebas/maquinado-cnc/11.jpg)
 /// caption
-**Resultado.** Trayectoria terminada sobre el material después del maquinado.
+**Resultado.** Tablero de madera con la trayectoria grabada por la máquina roja.
 ///
 
 </div>
